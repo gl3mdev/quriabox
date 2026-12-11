@@ -2,430 +2,486 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quariabox Courier</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Oxanium:wght@700&family=Raleway:wght@400;700;800&family=Rubik:wght@400&display=swap"
-        rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quariabox Courier</title>
+  <link rel="stylesheet" href="src/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oxanium:wght@700&family=Raleway:wght@400;700;800&family=Rubik:wght@400&display=swap"
+    rel="stylesheet">
 </head>
-<header class="header">
+
+<body>
+
+  <header class="header section-padding">
     <div class="container header__container">
-        <a class="header__logo" href="index.html">
-            <img src="images/logo.svg" alt="quariabox logo" width="145" height="36">
-        </a>
-        <div class="header__right">
-            <nav class="header__nav">
-                <ul class="header__menu">
-                    <li class="header__menu-item">
-                        <a class="header__menu-link header__menu-link--active" href="index.html">Home</a>
-                    </li>
-                    <li class="header__menu-item">
-                        <a class="header__menu-link" href="#">Our services</a>
-                    </li>
-                    <li class="header__menu-item">
-                        <a class="header__menu-link" href="#">About Us</a>
-                    </li>
-                    <li class="header__menu-item">
-                        <a class="header__menu-link" href="#">What's new?</a>
-                    </li>
-                </ul>
-            </nav>
-            <div class="header__actions">
-                <button class="btn header__btn" type="button">
-                    <img src="images/search.svg" alt="search">
-                </button>
-                <button class="btn header__btn-contact">Contact us</button>
-            </div>
+      <a class="header__logo" href="index.html">
+        <img src="/src/assets/logo.svg" alt="quariabox logo" width="145" height="36">
+      </a>
+      <div class="header__right">
+        <nav class="header__nav">
+          <button class="header__burger" type="button" aria-label="Открыть меню">
+            <span></span>
+          </button>
+          <ul class="header__menu">
+            <li class="header__menu-item">
+              <a class="header__menu-link header__menu-link--active" href="index.html">Home</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="#">Our services</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="#">About Us</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="#">What's new?</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <button class="header__btn" type="button">
+            <img src="src/assets/search.svg" alt="search">
+          </button>
+          <button class="header__btn-contact">Contact us</button>
         </div>
+      </div>
     </div>
-</header>
+  </header>
 
-<main class="main">
-    <section class="hero">
-        <div class="container hero__container">
-            <div class="hero__content">
-                <h1 class="hero__title">A trusted provider of <span class="hero__title hero__title-bold"> courier
-                        services.</span></h1>
-                <p class="hero__text">We deliver your products safely to <br> your home in a reasonable time.</p>
-                <a href="#" class="btn hero__btn">Get started</a>
-            </div>
-            <div class="hero__media">
-                <img src="images/hero-Illustration.svg" alt="Courier dellivery illustration" class="hero__img">
-            </div>
+  <main class="main">
+    <section class="hero section-padding">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">A trusted provider of <span class="hero__title hero__title-bold"> courier
+              services.</span></h1>
+          <p class="hero__text">We deliver your products safely to <br> your home in a reasonable time.</p>
+          <a href="#" class="hero__btn">Get started</a>
         </div>
+        <div class="hero__media">
+          <img src="src/assets/hero-Illustration.svg" alt="Courier dellivery illustration" class="hero__img">
+        </div>
+      </div>
     </section>
 
-    <section class="services">
-        <div class="container services__container">
-            <div class="services__title-group">
-                <span class="services__subtitle">SERVICES</span>
-                <h2 class="services__title">Our services for you</h2>
-            </div>
-            <ul class="services__list">
-                <li class="services__item service-card">
-                    <img src="images/services-icon.svg" alt="Business services" class="service-card__icon" width="60px"
-                        height="85px">
-                    <h3 class="service-card__title">Business Services</h3>
-                    <p class="service-card__text">We give you complete reliable delivery for your company. We will take
-                        full responsibility of the deliveries.</p>
-                    <ul class="service-card__list">
-                        <li class="service-card__item">
-                            <img src="images/Ellipse.png" alt="">
-                            Corporate goods
-                        </li>
-                        <li class="service-card__item">
-                            <img src="images/Ellipse.png" alt="">
-                            Shipment
-                        </li>
-                        <li class="service-card__item">
-                            <img src="images/Ellipse.png" alt="">
-                            Accesories
-                        </li>
-                    </ul>
-                    <a href="#" class="service-card__button">Learn more</a>
-                </li>
-                <li class="services__item service-card">
-                    <img src="images/services-icon2.svg" alt="Statewide Services" class="service-card__icon"
-                        width="60px" height="85px">
-                    <h3 class="service-card__title">Statewide Services</h3>
-                    <p class="service-card__text">Offering home delivery around the city, where your products will be
-                        at your doorstep within 48-72 hours.</p>
-                    <ul class="service-card__list">
-                        <li class="service-card__item">
-                            <img src="images/Ellipse.png" alt="">
-                            Personal items
-                        </li>
-                        <li class="service-card__item">
-                            <img src="images/Ellipse.png" alt="">
-                            Percels
-                        </li>
-                        <li class="service-card__item">
-                            <img src="images/Ellipse.png" alt="">
-                            Documents
-                        </li>
-                    </ul>
-                    <a href="#" class="service-card__button service-card__button--featured">Learn more</a>
-                </li>
-                <li class="services__item service-card">
-                    <img src="images/services-icon3.svg" alt="Personal Services" class="service-card__icon" width="60px"
-                        height="85px">
-                    <h3 class="service-card__title">Personal Services</h3>
-                    <p class="service-card__text">We give you complete reliable delivery for your company. We will take
-                        full responsibility of the deliveries.</p>
-                    <ul class="service-card__list">
-                        <li class="service-card__item">
-                            <img src="images/Ellipse.png" alt="">
-                            Gifts
-                        </li>
-                        <li class="service-card__item">
-                            <img src="images/Ellipse.png" alt="">
-                            Package
-                        </li>
-                        <li class="service-card__item">
-                            <img src="images/Ellipse.png" alt="">
-                            Documents
-                        </li>
-                    </ul>
-                    <a href="#" class="service-card__button">Learn more</a>
-
-                </li>
+    <section class="services section-padding">
+      <div class="container services__container">
+        <div class="services__title-group">
+          <span class="services__subtitle">SERVICES</span>
+          <h2 class="services__title">Our services for you</h2>
+        </div>
+        <ul class="services__list">
+          <li class="services__item service-card">
+            <img src="src/assets/services-icon.svg" alt="Business services" class="service-card__icon" width="60px"
+              height="85px">
+            <h3 class="service-card__title">Business Services</h3>
+            <p class="service-card__text">We give you complete reliable delivery for your company. We will
+              take
+              full responsibility of the deliveries.</p>
+            <ul class="service-card__list">
+              <li class="service-card__item">
+                <img src="src/assets/Ellipse.png" alt="">
+                Corporate goods
+              </li>
+              <li class="service-card__item">
+                <img src="src/assets/Ellipse.png" alt="">
+                Shipment
+              </li>
+              <li class="service-card__item">
+                <img src="src/assets/Ellipse.png" alt="">
+                Accesories
+              </li>
             </ul>
-        </div>
-    </section>
-
-    <section class="stats">
-        <div class="container stats__container">
-            <ul class="stats__list">
-                <li class="stats__item">
-                    <div class="stats__icon-wrapper">
-                        <img src="images/counter-icon-1.svg" alt="" class="stats__icon">
-                    </div>
-                    <h3 class="stats__number">26+</h3>
-                    <p class="stats__text">Awards won</p>
-                </li>
-                <li class="stats__item">
-                    <div class="stats__icon-wrapper">
-                        <img src="images/counter-icon-2.svg" alt="" class="stats__icon">
-                    </div>
-                    <h3 class="stats__number">65+</h3>
-                    <p class="stats__text">States covered</p>
-                </li>
-                <li class="stats__item">
-                    <div class="stats__icon-wrapper">
-                        <img src="images/counter-icon-3.svg" alt="" class="stats__icon">
-                    </div>
-                    <h3 class="stats__number">689K+</h3>
-                    <p class="stats__text">Happy clients</p>
-                </li>
-                <li class="stats__item">
-                    <div class="stats__icon-wrapper">
-                        <img src="images/counter-icon-4.svg" alt="" class="stats__icon">
-                    </div>
-                    <h3 class="stats__number">130M+</h3>
-                    <p class="stats__text">Goods delivered</p>
-                </li>
-                <li class="stats__item">
-                    <div class="stats__icon-wrapper">
-                        <img src="images/counter-icon-5.svg" alt="" class="stats__icon">
-                    </div>
-                    <h3 class="stats__number">130M+</h3>
-                    <p class="stats__text">Business hours</p>
-                </li>
+            <a href="#" class="service-card__button">Learn more</a>
+          </li>
+          <li class="services__item service-card">
+            <img src="src/assets/services-icon2.svg" alt="Statewide Services" class="service-card__icon" width="60px"
+              height="85px">
+            <h3 class="service-card__title">Statewide Services</h3>
+            <p class="service-card__text">Offering home delivery around the city, where your products will
+              be
+              at your doorstep within 48-72 hours.</p>
+            <ul class="service-card__list">
+              <li class="service-card__item">
+                <img src="src/assets/Ellipse.png" alt="">
+                Personal items
+              </li>
+              <li class="service-card__item">
+                <img src="src/assets/Ellipse.png" alt="">
+                Percels
+              </li>
+              <li class="service-card__item">
+                <img src="src/assets/Ellipse.png" alt="">
+                Documents
+              </li>
             </ul>
-        </div>
+            <a href="#" class="service-card__button service-card__button--featured">Learn more</a>
+          </li>
+          <li class="services__item service-card">
+            <img src="src/assets/services-icon3.svg" alt="Personal Services" class="service-card__icon" width="60px"
+              height="85px">
+            <h3 class="service-card__title">Personal Services</h3>
+            <p class="service-card__text">We give you complete reliable delivery for your company. We will
+              take
+              full responsibility of the deliveries.</p>
+            <ul class="service-card__list">
+              <li class="service-card__item">
+                <img src="src/assets/Ellipse.png" alt="">
+                Gifts
+              </li>
+              <li class="service-card__item">
+                <img src="src/assets/Ellipse.png" alt="">
+                Package
+              </li>
+              <li class="service-card__item">
+                <img src="src/assets/Ellipse.png" alt="">
+                Documents
+              </li>
+            </ul>
+            <a href="#" class="service-card__button">Learn more</a>
+
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <section class="video-banner">
-        <div class="container">
-            <div class="video-banner__wrapper">
-                <img src="images/video-preview.jpg" alt="Fastest delivery video preview" class="vide-banner__img">
-                <div class="video-banner__overlay">
-                    <button class="video-banner__btn" type="button">
-                        <img src="images/play-icon.svg" alt="Play video">
-                    </button>
-                    <h2 class="video-banner__title">FASTEST DELIVERY</h2>
-                    <p class="video-banner__text">You can get your valuable item in the fastest period of time with
-                        safety. Because your emergency <br>is our first priority</p>
-                </div>
-            </div>
+    <section class="calculator section-padding">
+      <div class="container calculator__container">
+        <h2 class="calculator__title">Calculate Delivery Cost</h2>
+        <div class="calculator__box">
+          <form action="" class="calculator__form">
+            <input type="number" class="calculator__weight" value="1" min="1" max="100">
+            <select name="" id="" class="calculator__tarif">
+              <option value="10">Standart (10$ / kg)</option>
+              <option value="20">Express (20$ / kg)</option>
+              <option value="35">Same Day (35$/ kg)</option>
+            </select>
+            <label class="calculator__checkbox-label"><input type="checkbox" class="calculator__insurance">Fragile cargo
+              insurance (+15$)</label>
+          </form>
+          <p class="calculator__result">Total price: <span class="calculator__price">$ 10</span></p>
         </div>
+      </div>
     </section>
 
-    <section class="testimonials">
-        <div class="container">
-            <div class="testimonials__header">
-                <img src="images/quotes.svg" alt="" class="testimonials__img">
-                <div class="testimonials__titles">
-                    <span class="testimonials__subtitle">TESTIMONIAL</span>
-                    <h2 class="testimonials__title">Our Awesome Clients</h2>
-                </div>
+    <section class="stats section-padding">
+      <div class="container stats__container">
+        <ul class="stats__list">
+          <li class="stats__item">
+            <div class="stats__icon-wrapper">
+              <img src="src/assets/counter-icon-1.svg" alt="" class="stats__icon">
             </div>
-            <div class="testimonials__content">
-                <ul class="testimonials__list">
-                    <li class="testimonials__item testimonial-card">
-                        <h4 class="testimonial-card__title">Fantastic service!</h4>
-                        <p class="testimonial-card__text">I purchased a phone from an e-commerce site, and this courier
-                            service provider assisted me in getting it delivered to my home. I received my phone within
-                            one day, and I was really satisfied with their service when I received it. They are really
-                            quick and dependable. They give me with the option of real-time delivery status, which
-                            allows me to track the progress of my goods delivery. I get a lot of questions from call
-                            center support and key account managers. They come highly recommended. Confidently say that
-                            they are really reliable.</p>
-                        <div class="testimonial-card__footer">
-                            <div class="testimonal-card__rating">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                            </div>
-                            <div class="testimonial-card__about">
-                                <div class="testimonial-card__author">
-                                    <span class="testimonial-card__about-name">Yves Tanguy</span>
-                                    <span class="testimonial-card__about-role">Chief Executive, DLF</span>
-                                </div>
-                                <img src="images/Avatar.png" alt="" class="testimonial-card__avatar">
-                            </div>
-                        </div>
-                    </li>
-                    <li class="testiminials__item testimonial-card testimonial-card--active">
-                        <h4 class="testimonial-card__title">Fantastic service!</h4>
-                        <p class="testimonial-card__text">I purchased a phone from an e-commerce site, and this courier
-                            service provider assisted me in getting it delivered to my home. I received my phone within
-                            one day, and I was really satisfied with their service when I received it. They are really
-                            quick and dependable. They give me with the option of real-time delivery status, which
-                            allows me to track the progress of my goods delivery. I get a lot of questions from call
-                            center support and key account managers. They come highly recommended. Confidently say that
-                            they are really reliable.</p>
-                        <div class="testimonial-card__footer">
-                            <div class="testimonal-card__rating">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                            </div>
-                            <div class="testimonial-card__about">
-                                <div class="testimonial-card__author">
-                                    <span class="testimonial-card__about-name">Yves Tanguy</span>
-                                    <span class="testimonial-card__about-role">Chief Executive, DLF</span>
-                                </div>
-                                <img src="images/Avatar.png" alt="" class="testimonial-card__avatar">
-                            </div>
-                        </div>
-                    </li>
-                    <li class="testimonial__item testimonial-card">
-                        <h4 class="testimonial-card__title">Fantastic service!</h4>
-                        <p class="testimonial-card__text">I purchased a phone from an e-commerce site, and this courier
-                            service provider assisted me in getting it delivered to my home. I received my phone within
-                            one day, and I was really satisfied with their service when I received it. They are really
-                            quick and dependable. They give me with the option of real-time delivery status, which
-                            allows me to track the progress of my goods delivery. I get a lot of questions from call
-                            center support and key account managers. They come highly recommended. Confidently say that
-                            they are really reliable.</p>
-                        <div class="testimonial-card__footer">
-                            <div class="testimonal-card__rating">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                                <img src="images/star.png" alt="">
-                            </div>
-                            <div class="testimonial-card__author">
-                                <div class="testimonial-card__about">
-                                    <div class="testimonial-card__author">
-                                        <span class="testimonial-card__about-name">Yves Tanguy</span>
-                                        <span class="testimonial-card__about-role">Chief Executive, DLF</span>
-                                    </div>
-                                    <img src="images/Avatar.png" alt="" class="testimonial-card__avatar">
-                                </div>
-                            </div>
-                    </li>
-                </ul>
-                <ul class="testimonials__dots">
-                    <li class="testimonials__dot">
-                        <img src="images/dot-inactive.svg" alt="">
-                    </li>
-                    <li class="testimonials__dot testimonials__dot--active">
-                        <img src="images/dot-active.svg" alt="">
-                    </li>
-                    <li class="testimonials__dot">
-                        <img src="images/dot-inactive.svg" alt="">
-                    </li>
-                </ul>
+            <h3 class="stats__number">26+</h3>
+            <p class="stats__text">Awards won</p>
+          </li>
+          <li class="stats__item">
+            <div class="stats__icon-wrapper">
+              <img src="src/assets/counter-icon-2.svg" alt="" class="stats__icon">
             </div>
-        </div>
+            <h3 class="stats__number">65+</h3>
+            <p class="stats__text">States covered</p>
+          </li>
+          <li class="stats__item">
+            <div class="stats__icon-wrapper">
+              <img src="src/assets/counter-icon-3.svg" alt="" class="stats__icon">
+            </div>
+            <h3 class="stats__number">689K+</h3>
+            <p class="stats__text">Happy clients</p>
+          </li>
+          <li class="stats__item">
+            <div class="stats__icon-wrapper">
+              <img src="src/assets/counter-icon-4.svg" alt="" class="stats__icon">
+            </div>
+            <h3 class="stats__number">130M+</h3>
+            <p class="stats__text">Goods delivered</p>
+          </li>
+          <li class="stats__item">
+            <div class="stats__icon-wrapper">
+              <img src="src/assets/counter-icon-5.svg" alt="" class="stats__icon">
+            </div>
+            <h3 class="stats__number">130M+</h3>
+            <p class="stats__text">Business hours</p>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <section class="callback">
-        <div class="container callback__container">
-            <div class="callback__media">
-                <img src="images/Illustration-callback.svg" alt="">
-                <span class="callback__media-subtitle">REQUEST A CALLBACK</span>
-                <h2 class="callback__media-title">We will contact in the shortest time.</h2>
-                <span class="callback__media-date">Monday to Friday, 9am-5pm.</span>
-            </div>
-            <div class="callback__content">
-                <form action="" class="callback__form">
-                    <input type="text" name="user-name" placeholder="Name" id="" class="callback__input" required>
-                    <input type="email" name="user-email" placeholder="Email" id="" class="callback__input" required>
-                    <textarea name="user-massage" placeholder="Message" id="" class="callback__textarea"></textarea>
-                    <button type="submit" class="btn callback__btn">Send Message</button>
-                </form>
-            </div>
-
+    <section class="video-banner section-padding">
+      <div class="container">
+        <div class="video-banner__wrapper">
+          <img src="src/assets/video-preview.jpg" alt="Fastest delivery video preview" class="video-banner__img">
+          <div class="video-banner__overlay">
+            <button class="video-banner__btn" type="button">
+              <img src="src/assets/play-icon.svg" alt="Play video">
+            </button>
+            <h2 class="video-banner__title">FASTEST DELIVERY</h2>
+            <p class="video-banner__text">You can get your valuable item in the fastest period of time with
+              safety. Because your emergency <br>is our first priority</p>
+          </div>
         </div>
+      </div>
     </section>
 
-    <section class="find-us">
-        <div class="container">
-            <div class="find-us__header">
-                <span class="find-us__subtitle">FIND US</span>
-                <h2 class="find-us__title">Access us easily</h2>
-            </div>
-            <div class="find-us__content">
-                <div class="find-us__media">
-                    <img src="images/Map.png" alt="Наше месторасположение" width="760" height="428">
-                </div>
-                <div class="find-us__info">
-                    <h3 class="find-us__info-header">Contact with us</h3>
-                    <div class="find-us__info-item">
-                        <img src="images/find-us-location.svg" alt="" width="27px" height="27px">
-                        <span class="find-us__info-text">2277 Lorem Ave, San Diego, CA 22553</span>
+    <section class="testimonials section-padding">
+      <div class="container">
+        <div class="testimonials__header">
 
-                    </div>
-                    <div class="find-us__info-item">
-                        <img src="images/find-us-time.svg" alt="" width="22px" height="22px">
-                        <span class="find-us__info-text">Monday - Friday: 10 am - 10pm <br> Sunday: 11 am - 9pm</span>
-
-                    </div>
-                    <div class="find-us__info-item">
-                        <img src="images/find-us-mail.svg" alt="" width="22px" height="18px">
-                        <span class="find-us__info-text">info@quriarbox.com</span>
-                    </div>
-                    <div class="find-us__social">
-                        <a href="#" class="find-us__social-link">
-                            <img src="images/find-us-fb.svg" alt="Facebook"></a>
-                        <a href="#" class="find-us__social-link">
-                            <img src="images/find-us-inst.svg" alt="Instagram"></a>
-                        <a href="#" class="find-us__social-link">
-                            <img src="images/find-us-tw.svg" alt="Twitter"></a>
-                    </div>
-                </div>
-            </div>
-            <a class="find-us__btn" href="tel:123456789">
-                <img src="images/find-us-phone.svg" alt="" width="30px" height="30px">
-                <span class="find-us__btn-text">Call us to delivery 123-456789</span>
-            </a>
+          <div class="testimonials__titles">
+            <img src="src/assets/quotes.svg" alt="" class="testimonials__img">
+            <span class="testimonials__subtitle">TESTIMONIAL</span>
+            <h2 class="testimonials__title">Our Awesome Clients</h2>
+          </div>
         </div>
+        <div class="testimonials__content">
+          <ul class="testimonials__list">
+            <li class="testimonial-card">
+              <h4 class="testimonial-card__title">Fantastic service!</h4>
+              <p class="testimonial-card__text">I purchased a phone from an e-commerce site, and this
+                courier
+                service provider assisted me in getting it delivered to my home. I received my phone
+                within
+                one day, and I was really satisfied with their service when I received it. They are
+                really
+                quick and dependable. They give me with the option of real-time delivery status, which
+                allows me to track the progress of my goods delivery. I get a lot of questions from call
+                center support and key account managers. They come highly recommended. Confidently say
+                that
+                they are really reliable.</p>
+              <div class="testimonial-card__footer">
+                <div class="testimonial-card__rating">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                </div>
+                <div class="testimonial-card__about">
+                  <div class="testimonial-card__author">
+                    <span class="testimonial-card__about-name">Yves Tanguy</span>
+                    <span class="testimonial-card__about-role">Chief Executive, DLF</span>
+                  </div>
+                  <img src="src/assets/Avatar.png" alt="" class="testimonial-card__avatar">
+                </div>
+              </div>
+            </li>
+            <li class="testimonial-card testimonial-card--active">
+              <h4 class="testimonial-card__title">Fantastic service!</h4>
+              <p class="testimonial-card__text">I purchased a phone from an e-commerce site, and this
+                courier
+                service provider assisted me in getting it delivered to my home. I received my phone
+                within
+                one day, and I was really satisfied with their service when I received it. They are
+                really
+                quick and dependable. They give me with the option of real-time delivery status, which
+                allows me to track the progress of my goods delivery. I get a lot of questions from call
+                center support and key account managers. They come highly recommended. Confidently say
+                that
+                they are really reliable.</p>
+              <div class="testimonial-card__footer">
+                <div class="testimonal-card__rating">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                </div>
+                <div class="testimonial-card__about">
+                  <div class="testimonial-card__author">
+                    <span class="testimonial-card__about-name">Yves Tanguy</span>
+                    <span class="testimonial-card__about-role">Chief Executive, DLF</span>
+                  </div>
+                  <img src="src/assets/Avatar.png" alt="" class="testimonial-card__avatar">
+                </div>
+              </div>
+            </li>
+            <li class="testimonial-card">
+              <h4 class="testimonial-card__title">Fantastic service!</h4>
+              <p class="testimonial-card__text">I purchased a phone from an e-commerce site, and this
+                courier
+                service provider assisted me in getting it delivered to my home. I received my phone
+                within
+                one day, and I was really satisfied with their service when I received it. They are
+                really
+                quick and dependable. They give me with the option of real-time delivery status, which
+                allows me to track the progress of my goods delivery. I get a lot of questions from call
+                center support and key account managers. They come highly recommended. Confidently say
+                that
+                they are really reliable.</p>
+              <div class="testimonial-card__footer">
+                <div class="testimonal-card__rating">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                  <img src="src/assets/star.png" alt="">
+                </div>
+                <div class="testimonial-card__about">
+                  <div class="testimonial-card__author">
+                    <span class="testimonial-card__about-name">Yves Tanguy</span>
+                    <span class="testimonial-card__about-role">Chief Executive, DLF</span>
+                  </div>
+                  <img src="src/assets/Avatar.png" alt="" class="testimonial-card__avatar">
+                </div>
+              </div>
+            </li>
+          </ul>
+          <ul class="testimonials__dots">
+            <li class="testimonials__dot">
+              <img src="src/assets/dot-inactive.svg" alt="">
+            </li>
+            <li class="testimonials__dot testimonials__dot--active">
+              <img src="src/assets/dot-active.svg" alt="">
+            </li>
+            <li class="testimonials__dot">
+              <img src="src/assets/dot-inactive.svg" alt="">
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="callback section-padding">
+      <div class=" container callback__container">
+        <div class="callback__media">
+          <img src="src/assets/Illustration-callback.svg" alt="">
+          <span class="callback__media-subtitle">REQUEST A CALLBACK</span>
+          <h2 class="callback__media-title">We will contact in the shortest time.</h2>
+          <span class="callback__media-date">Monday to Friday, 9am-5pm.</span>
+        </div>
+        <div class="callback__content">
+          <form action="" class="callback__form" novalidate>
+            <input type="text" name="user-name" placeholder="Name" id="" class="callback__input" required>
+            <input type="email" name="user-email" placeholder="Email" id="" class="callback__input" required>
+            <textarea name="user-massage" placeholder="Message" id="" class="callback__textarea"></textarea>
+            <button type="submit" class="callback__btn">Send Message</button>
+          </form>
+          <p class="callback__message"></p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="find-us section-padding">
+      <div class="container">
+        <div class="find-us__header">
+          <span class="find-us__subtitle">FIND US</span>
+          <h2 class="find-us__title">Access us easily</h2>
+        </div>
+        <div class="find-us__content">
+          <div class="find-us__media">
+            <img class="find-us__map" src="src/assets/Map.png" alt="Наше месторасположение" width="760" height="428">
+          </div>
+          <div class="find-us__info">
+            <h3 class="find-us__info-header">Contact with us</h3>
+            <div class="find-us__info-item">
+              <img src="src/assets/find-us-location.svg" alt="" width="27px" height="27px">
+              <span class="find-us__info-text">2277 Lorem Ave, San Diego, CA 22553</span>
+
+            </div>
+            <div class="find-us__info-item">
+              <img src="src/assets/find-us-time.svg" alt="" width="22px" height="22px">
+              <span class="find-us__info-text">Monday - Friday: 10 am - 10pm <br> Sunday: 11 am -
+                9pm</span>
+
+            </div>
+            <div class="find-us__info-item">
+              <img src="src/assets/find-us-mail.svg" alt="" width="22px" height="18px">
+              <span class="find-us__info-text">info@quriarbox.com</span>
+            </div>
+            <div class="find-us__social">
+              <a href="#" class="find-us__social-link">
+                <img src="src/assets/find-us-fb.svg" alt="Facebook"></a>
+              <a href="#" class="find-us__social-link">
+                <img src="src/assets/find-us-inst.svg" alt="Instagram"></a>
+              <a href="#" class="find-us__social-link">
+                <img src="src/assets/find-us-tw.svg" alt="Twitter"></a>
+            </div>
+          </div>
+        </div>
+        <a class="find-us__btn" href="tel:123456789">
+          <img src="src/assets/find-us-phone.svg" alt="" width="30px" height="30px">
+          <span class="find-us__btn-text">Call us to delivery 123-456789</span>
+        </a>
+      </div>
     </section>
 
     <section class="subscribe">
-        <div class="container subscribe__container">
-            <div class="subscribe__content">
-                <h2 class="subscribe__title">Get an update every week</h2>
-                <p class="subscribe__text">We ensure that your product is delivered in the safest possible manner, at
-                    the
-                    correct location, at the right time.</p>
-            </div>
-            <div class="subscribe__action">
-                <span class="subscribe__subtitle">SUBSCRIBE TO NEWSLETTER</span>
-                <form action="#" method="post" class="subscribe__form">
-                    <input type="email" name="email" id="" placeholder="Enter your email" class="subscribe__input">
-                    <button class="subscribe__btn" type="submit">Subscribe</button>
-                </form>
-            </div>
+      <div class="container subscribe__container">
+        <div class="subscribe__content">
+          <h2 class="subscribe__title">Get an update every week</h2>
+          <p class="subscribe__text">We ensure that your product is delivered in the safest possible manner,
+            at
+            the
+            correct location, at the right time.</p>
         </div>
+        <div class="subscribe__action">
+          <span class="subscribe__subtitle">SUBSCRIBE TO NEWSLETTER</span>
+          <form action="#" method="post" class="subscribe__form" type="submit">
+            <input type="text" name="email" id="" placeholder="Enter your email" class="subscribe__input">
+            <button class="subscribe__btn" type="submit">Subscribe</button>
+          </form>
+          <p class="subscribe__message"></p>
+        </div>
+      </div>
     </section>
-</main>
+  </main>
 
-<footer class="footer">
+  <footer class="footer">
     <div class="container">
-        <div class="footer__top">
-            <div class="footer__about">
-                <img src="images/footer-logo.svg" alt="Quariabox logo" class="footer__logo" width="165" height="50">
-                <p class="footer__about-text">The most trusted Courier company in your area.</p>
-            </div>
-            <div class="footer__links">
-                <h3 class="footer__links-header">Other links</h3>
-                <ul class="footer__links-list">
-                    <li class="footer__links-item"><a href="#">Blogs</a></li>
-                    <li class="footer__links-item"><a href="#">Movers website</a></li>
-                    <li class="footer__links-item"><a href="#">Traffic Update</a></li>
-                </ul>
-            </div>
-            <div class="footer__links">
-                <h3 class="footer__links-header">Services</h3>
-                <ul class="footer__links-list">
-                    <li class="footer__links-item"><a href="#">Corporate goods</a></li>
-                    <li class="footer__links-item"><a href="#">Artworks</a></li>
-                    <li class="footer__links-item"><a href="#">Documents</a></li>
-                </ul>
-            </div>
-            <div class="footer__links">
-                <h3 class="footer__links-header">Customer Care</h3>
-                <ul class="footer__links-list">
-                    <li class="footer__links-item"><a href="#">About Us</a></li>
-                    <li class="footer__links-item"><a href="#">Contact US</a></li>
-                    <li class="footer__links-item"><a href="#">Get Update</a></li>
-                </ul>
-            </div>
+      <div class="footer__top">
+        <div class="footer__about">
+          <img src="src/assets/footer-logo.svg" alt="Quariabox logo" class="footer__logo" width="165" height="50">
+          <p class="footer__about-text">The most trusted Courier company in your area.</p>
         </div>
+        <div class="footer__links">
+          <h3 class="footer__links-header">Other links</h3>
+          <ul class="footer__links-list">
+            <li class="footer__links-item"><a href="#">Blogs</a></li>
+            <li class="footer__links-item"><a href="#">Movers website</a></li>
+            <li class="footer__links-item"><a href="#">Traffic Update</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h3 class="footer__links-header">Services</h3>
+          <ul class="footer__links-list">
+            <li class="footer__links-item"><a href="#">Corporate goods</a></li>
+            <li class="footer__links-item"><a href="#">Artworks</a></li>
+            <li class="footer__links-item"><a href="#">Documents</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h3 class="footer__links-header">Customer Care</h3>
+          <ul class="footer__links-list">
+            <li class="footer__links-item"><a href="#">About Us</a></li>
+            <li class="footer__links-item"><a href="#">Contact US</a></li>
+            <li class="footer__links-item"><a href="#">Get Update</a></li>
+          </ul>
+        </div>
+      </div>
     </div>
     <div class="footer__bottom">
-        <div class="container footer__bottom-container">
-            <p class="footer__bottom-text">All rights Reserved © Your Company, 2021</p>
-            <p class="footer__bottom-text">Made with heart by <a href="#"
-                    class="footer__bottom-text--orange">ThemeWagon</a></p>
-        </div>
+      <div class="container footer__bottom-container">
+        <p class="footer__bottom-text">All rights Reserved © Your Company, 2021</p>
+        <p class="footer__bottom-text">Made with heart by <a href="#" class="footer__bottom-text--orange">ThemeWagon</a>
+        </p>
+      </div>
     </div>
 
-</footer>
-
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+  <div class="modal">
+    <div class="modal__window">
+      <button class="modal__close" type="button">&times;</button>
+      <h3 class="modal__title">Contact Us</h3>
+      <form action="" class="modal__form">
+        <input type="text" name="user-name" id="" class="modal__input" placeholder="Name">
+        <input type="text" name="user-email" class="modal__input" placeholder="Email">
+        <button class="modal__btn" type="submit">Send</button>
+      </form>
+      <p class="modal__message"></p>
+    </div>
+  </div>
 </body>
 
 </html>
